@@ -1,0 +1,54 @@
+.footer_hobbie_details {
+  background: transparent;
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#3C000000,endColorstr=#3C000000);
+  zoom: 1;
+  margin: 0 auto;
+  width: 300px;
+  padding-bottom: 15px;
+  font-size: 17px;
+ font-weight: bold;
+  color: #2c2c3a;
+
+}
+
+.footer {
+  margin-top: 40px;
+  margin: 2% 5%;
+  bottom: 0px;
+  background: transparent;
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#3C000000,endColorstr=#3C000000);
+  zoom: 1;
+  width: 100%;
+  color: #494969;
+  position: relative;
+  top: 43px;
+  font-size: 17px;
+  font-weight: bold;
+  color: #2c2c3a;
+
+}
+
+
+.footer_cover {
+  position: absolute;
+  height: 40px;
+  margin-top: 40px;
+  margin-left: 5%;
+  bottom: 0px;
+  background: transparent;
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#3C000000,endColorstr=#3C000000);
+  zoom: 1;
+  width: 100%;
+  font-size: 17px;
+  font-weight: bold; 
+  color: #2c2c3a;
+
+}
+
+@media all and (max-width: 600px) {
+
+  .footer_hobbie_details {
+    font-size: 17px;
+    padding-left: 3%;
+  }
+}

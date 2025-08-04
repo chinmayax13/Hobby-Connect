@@ -1,0 +1,72 @@
+# Root .gitignore for HobbyConnect Project
+
+# Environment files (CRITICAL - Never commit these!)
+.env
+*.env
+!.env.example
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+
+# Node.js (Frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# React/Vite build outputs
+dist/
+build/
+
+# Java/Maven (Backend)
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Spring Boot
+spring-backend/.env
+spring-backend/logs/
+
+# Database
+*.db
+*.sqlite
+
+# Security - Never commit these!
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+
+# Package files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.rar
+*.tar
+*.zip

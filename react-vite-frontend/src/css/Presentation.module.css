@@ -1,0 +1,113 @@
+.presentation {
+  display: flex;
+  width: 90%;
+  margin: 15% auto;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.introduction {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.intro_text h1 {
+  font-size: 48px;
+  font-weight: 900;
+  background: linear-gradient(to right, #4b0082, #8a2be2); /* Deep violet gradient */
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+}
+
+.intro_text p {
+  margin-top: 5px;
+  font-size: 20px;
+  color: #4c367c; /* Deep violet */
+  line-height: 1.6;
+}
+
+/* CTA */
+.buttons {
+  padding-top: 40px;
+}
+.btn_link{
+  color: white;
+}
+.btn_first {
+  border: 2px solid #8a2be2;
+  background: #8a2be2;
+  color: white;
+  width: 160px;
+  height: 50px;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(138, 43, 226, 0.2);
+}
+
+.btn_first:hover {
+  color: #4b0082;
+  border-color: #4b0082;
+  box-shadow: 0 6px 15px rgba(138, 43, 226, 0.4);
+  transform: scale(1.03);
+}
+
+/* Responsive tweaks */
+@media all and (max-width: 1250px) {
+  .presentation {
+    margin: 22% auto;
+  }
+
+  .introduction {
+    width: 60%;
+  }
+}
+
+@media all and (max-width: 1025px) {
+  .presentation {
+    margin: 17% auto;
+  }
+
+  .intro_text h1 {
+    font-size: 42px;
+  }
+
+  .intro_text p {
+    font-size: 18px;
+  }
+}
+
+@media all and (max-width: 900px) {
+  .introduction {
+    width: 85%;
+    margin: auto;
+  }
+}
+
+@media all and (max-width: 650px) {
+  .presentation {
+    margin: 18% auto;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .intro_text h1 {
+    font-size: 30px;
+    width: 95%;
+  }
+
+  .intro_text p {
+    font-size: 16px;
+    width: 90%;
+  }
+
+  .buttons {
+    padding-top: 25px;
+  }
+}
